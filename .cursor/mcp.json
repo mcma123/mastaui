@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mastra-search": {
+      "command": "node",
+      "args": [
+        "src/mastra/mcp-server.ts"
+      ]
+    }
+  }
+}
